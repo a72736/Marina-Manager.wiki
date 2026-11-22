@@ -2,6 +2,4 @@
 ----
 ### Visão geral do projeto
 
-Este projeto visa criar uma aplicação de gerência de marinas.
-
-Esta aplicação destina-se a qualquer marina que precise de um sistema organizado de gestão de marinas.
+Este projeto tem como objetivo desenvolver uma aplicação web/móvel de gestão de marinas, concebida para centralizar e otimizar as operações diárias de infraestruturas náuticas de qualquer dimensão. A plataforma pretende oferecer uma solução estruturada para a administração de amarrações, clientes, serviços e faturação.
