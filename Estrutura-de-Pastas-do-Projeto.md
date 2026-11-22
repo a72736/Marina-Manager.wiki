@@ -1,10 +1,14 @@
 ## Marina_Manager/
      
-     ├── core/              
-     │     ├── berths.py          
-     │     ├── stays.py           
-     │     └── vessels.py         
+     ├──── core/              
+     │       ├── berths.py          
+     │       ├── stays.py           
+     │       └── vessels.py         
      │
+     ├─── docs/              
+     │      ├── MANUAL_CLI.md        
+     │      └── reports.py  
+     |
      ├── services/           
      │   ├── backups.py         
      │   ├── f_reports.py      
