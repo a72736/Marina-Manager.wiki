@@ -65,8 +65,3 @@ Dicionário `stays: Dict[str, dict]` indexado por ID sequencial formatado (`stay
 * **Relatórios e exportação (`f_reports.py`):** `ReportManager` recebe listas de embarcações, postos e estadias para calcular métricas de ocupação, identificar estadias em atraso e exportar estadias para `relatorio_estadias.csv`[cite: 7].
 * **Auditoria (`logs.py`):** `configurar_logger()` cria um logger (`MarinaAudit`) que escreve eventos com data/hora, nível e mensagem em `marina_audit.log` (`UTF-8`)[cite: 8].
 
----
-
-> **Nota técnica detetada no código (boa para revisão interna / documentação de melhorias):**
-> * Em `berths.py`, o método `update_berth_maintenance` aparece definido duas vezes seguidas[cite: 3]. No `main.py` é chamada `bm.set_berth_occupancy(...)`[cite: 10], que não consta na versão de `berths.py` enviada[cite: 3] — convém verificar se esse método está noutro ramo ou ficheiro[cite: 2].
-> * Em `f_reports.py`, alguns campos e estados esperados (`"ocupado"`, `"manutencao"`, `"ativa"`, `"data_saida_prevista"`) diferem ligeiramente dos usados em `berths.py` e `stays.py` (`"OCUPADA"`, `"MANUTENCAO"`, `"ATIVA"`, `"planned_days"`)[cite: 3, 4, 7], o que vale a pena alinhar[cite: 3, 4, 7].
