@@ -1,6 +1,6 @@
 ## Estrutura de Dados
 
-A aplicação organiza os dados em memória através de **dicionários indexados por identificador único** (`dict[str, dict]`) dentro das classes gestoras (`VesselManager`, `BerthManager` e `StayManager`)[cite: 11, 12, 13, 20], com persistência em ficheiro **JSON** (`marina_data.json` via `storage`), cópias de segurança datadas (`backups_2.py`), relatórios/exportação (`f_reports_2.py` e `reports`), registo de auditoria (`logs_2.py`) e documentação operacional (`MANUAL_CLI.md`)[cite: 14, 15, 16, 17, 18, 20].
+A aplicação organiza os dados em memória através de **dicionários indexados por identificador único** (`dict[str, dict]`) dentro das classes gestoras (`VesselManager`, `BerthManager` e `StayManager`)[cite: 11, 12, 13, 20]. A solução inclui persistência em ficheiro **JSON** (`marina_data.json` via `storage`), cópias de segurança datadas (`backups_2.py`), relatórios/exportação (`f_reports_2.py` e `reports`), registo de auditoria (`logs_2.py`) e documentação operacional (`MANUAL_CLI.md`)[cite: 14, 15, 16, 17, 18, 20].
 
 ---
 
@@ -52,7 +52,7 @@ Dicionário `stays: Dict[str, dict]` indexado por ID sequencial formatado (`stay
 
 ### 2. Relações, Alocação e Cálculo Tarifário
 
-* **Ligação entre entidades:** Cada estadia (`Stay`) associa uma embarcação (`vessel_reg`) a um posto (`berth_id`)[cite: 12], enquanto o posto mantém em `current_vessel` a embarcação atualmente atracada[cite: 11, 20].
+* **Ligação entre entidades:** Cada estadia (`Stay`) associa uma embarcação (`vessel_reg`) a um posto (`berth_id`)[cite: 12]. O posto mantém em `current_vessel` a embarcação atualmente atracada[cite: 11, 20].
 * **Alocação de vagas:** `find_suitable_berth(length, draft)` ordena as vagas livres por `max_length` crescente e devolve a primeira que cumpra `max_length >= length` e `max_draft >= draft`[cite: 11].
 * **Faturação no check-out:** O custo base diário é de `2.50€` por metro de comprimento da embarcação (`DAILY_RATE_PER_METER`)[cite: 12]. A este valor acrescem `3.00€`/dia (`WATER_FEE_PER_DAY`) se `use_water` for verdadeiro e `5.00€`/dia (`POWER_FEE_PER_DAY`) se `use_power` for verdadeiro[cite: 12].
 
