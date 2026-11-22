@@ -10,7 +10,8 @@
      │   ├── f_reports.py      
      │   └── logs.py           
      │
-     ├── tests/             
+     ├── tests/
+     |   ├── test_reports.py             
      │   └── testes.py          
      │
      ├── .gitignore             
